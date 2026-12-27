@@ -1,0 +1,560 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>100 Mapas Mentales para Aprender Inglés (A1 a C2)</title>
+<meta name="description" content="100 mapas mentales visuales para hispanohablantes que quieren aprender inglés de A1 a C2 sin memorizar listas eternas. PDF de 113 páginas con ejercicios, respuestas y 3 bonos gratis.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,700;12..96,800&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+  /* Paleta inspirada en el cuaderno visual de los mapas mentales */
+  :root{
+    --cor:#1d5fa7;          /* azul de las etiquetas A1–C2 */
+    --cor-2:#e14d6a;        /* coral de los subtítulos e íconos */
+    --ouro:#f59e0b;         /* dorado para destaque de la oferta */
+    --cor-clara:#eaf2fb;    /* azul suave para destaques */
+    --fundo:#faf6ee;        /* papel crema suave del cuaderno */
+    --texto:#1c2d4d;        /* azul marino tinta */
+    --cinza:#5a6577;
+    --borda:#e5ddd0;
+    --verde:#16a34a;
+    --vermelho:#e11d48;
+    --titulo:"Bricolage Grotesque",system-ui,sans-serif;
+    --corpo:"Inter",system-ui,sans-serif;
+  }
+  *{box-sizing:border-box;margin:0;padding:0}
+  html{scroll-behavior:smooth;overflow-x:clip}
+  body{font-family:var(--corpo);background:var(--fundo);color:var(--texto);line-height:1.55;padding-bottom:88px;-webkit-font-smoothing:antialiased;overflow-x:clip}
+  img{max-width:100%;display:block}
+  .wrap{max-width:780px;margin:0 auto;padding:0 20px}
+  section{padding:64px 0}
+  section.branco{background:#fff}
+  .sec-head{text-align:center;margin-bottom:24px}
+  .etiqueta{display:inline-block;font-size:12px;font-weight:700;letter-spacing:.08em;text-transform:uppercase;color:var(--cor);background:var(--cor-clara);padding:6px 12px;border-radius:99px;margin-bottom:14px}
+  h1,h2,h3{font-family:var(--titulo);line-height:1.1;letter-spacing:-.02em}
+  h1,h2{text-align:center}
+  h1{font-size:clamp(28px,7.5vw,48px);font-weight:800;margin-bottom:12px}
+  h2{font-size:clamp(25px,6.2vw,37px);font-weight:800;margin-bottom:12px}
+  h3{font-size:19px;font-weight:700;margin-bottom:6px}
+  .destaque{background:linear-gradient(90deg,var(--cor),var(--cor-2));-webkit-background-clip:text;background-clip:text;color:transparent}
+  .centro{text-align:center}
+  .sub{font-size:16px;color:var(--cinza);margin-bottom:20px;text-align:center}
+  .btn{display:flex;align-items:center;justify-content:center;gap:8px;width:100%;background:linear-gradient(90deg,var(--cor),var(--cor-2));color:#fff;font-weight:700;font-size:clamp(15px,4.3vw,18px);padding:16px 18px;border-radius:14px;text-decoration:none;box-shadow:0 10px 28px -8px rgba(29,95,167,.55);transition:transform .15s;white-space:nowrap}
+  .btn:hover{transform:translateY(-2px)}
+  .confianca{display:flex;flex-wrap:wrap;justify-content:center;gap:8px 18px;margin-top:16px;font-size:14px;color:var(--cinza)}
+  .confianca span::before{content:"✓ ";color:var(--verde);font-weight:700}
+
+  /* franja superior */
+  .faixa{background:var(--texto);color:#fff;text-align:center;font-size:13px;font-weight:600;padding:10px 16px}
+
+  /* contenedores de imagen estándar */
+  .img{position:relative;border-radius:20px;overflow:hidden;background:linear-gradient(135deg,var(--cor-clara),#fff);border:1px solid var(--borda);display:flex;align-items:center;justify-content:center;text-align:center;color:var(--cinza);font-size:13px;min-height:200px}
+  .img img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+
+  /* hero con mockup transparente flotante */
+  .hero{padding:28px 0 42px;background:radial-gradient(120% 70% at 50% 0%,var(--cor-clara),var(--fundo) 70%)}
+  .hero-mockup{margin:4px auto 14px;max-width:660px;background:transparent;border:none;box-shadow:none;padding:0}
+  .hero-mockup img{width:100%;height:auto;display:block;filter:drop-shadow(0 20px 28px rgba(28,45,77,.18))}
+
+  /* carrusel infinito continuo (marquee) de páginas reales del producto */
+  .marquee-sec{padding:20px 0 40px;background:linear-gradient(to bottom,var(--fundo),#fff);overflow:hidden}
+  .marquee-label{text-align:center;font-size:12px;font-weight:700;letter-spacing:.08em;text-transform:uppercase;color:var(--cinza);margin-bottom:14px}
+  .marquee{overflow:hidden;position:relative;width:100%;mask-image:linear-gradient(to right,transparent,#000 7%,#000 93%,transparent);-webkit-mask-image:linear-gradient(to right,transparent,#000 7%,#000 93%,transparent)}
+  .marquee-track{display:flex;gap:14px;width:max-content;animation:scroll-marquee 38s linear infinite}
+  .marquee:hover .marquee-track,.marquee:active .marquee-track{animation-play-state:paused}
+  .marquee-card{flex:none;width:clamp(210px,58vw,270px);background:#fff;border:1px solid var(--borda);border-radius:14px;overflow:hidden;box-shadow:0 10px 24px -16px rgba(28,45,77,.35)}
+  .marquee-card img{width:100%;aspect-ratio:3/2;object-fit:cover;display:block}
+  .marquee-card span{display:block;padding:6px 10px;font-size:12px;font-weight:600;color:var(--texto);text-align:center;background:#fff}
+  @keyframes scroll-marquee{
+    0%{transform:translateX(0)}
+    100%{transform:translateX(-50%)}
+  }
+
+  /* dolores */
+  .dores{display:grid;gap:10px;margin-top:20px}
+  .dor{display:flex;gap:12px;align-items:flex-start;background:var(--fundo);border:1px solid var(--borda);border-radius:14px;padding:16px;font-weight:500}
+  .dor::before{content:"✕";flex:none;width:24px;height:24px;border-radius:50%;background:#ffe4e6;color:var(--vermelho);font-size:12px;font-weight:800;display:flex;align-items:center;justify-content:center;margin-top:1px}
+  .dor-central{margin-top:18px;background:var(--cor-clara);border-left:4px solid var(--cor);border-radius:12px;padding:16px 18px;font-style:italic;color:var(--texto);font-weight:500;text-align:center}
+
+  /* números + niveles + carrusel interactivo "Por dentro" */
+  .numeros{display:grid;grid-template-columns:repeat(3,1fr);gap:10px;margin:22px 0 18px}
+  .numero{background:#fff;border:1px solid var(--borda);border-radius:16px;padding:16px 8px;text-align:center}
+  .numero b{display:block;font-family:var(--titulo);font-size:30px;font-weight:800;color:var(--cor)}
+  .numero span{font-size:13px;color:var(--cinza)}
+  .niveles{display:flex;flex-wrap:wrap;gap:8px;justify-content:center;margin-bottom:24px}
+  .nivel{background:#fff;border:1px solid var(--borda);border-radius:99px;padding:6px 12px;font-size:13px;font-weight:600;color:var(--texto)}
+  .nivel b{color:var(--cor)}
+
+  .carrossel{position:relative;margin-top:6px}
+  .carrossel-viewport{overflow:hidden;border-radius:18px;border:1px solid var(--borda);background:#fff;box-shadow:0 16px 36px -22px rgba(28,45,77,.42)}
+  .carrossel-track{display:flex;transition:transform .45s cubic-bezier(.22,.61,.36,1)}
+  .carrossel-slide{flex:0 0 100%;display:flex;flex-direction:column}
+  .carrossel-slide img{width:100%;aspect-ratio:3/2;object-fit:cover;display:block;background:#fff}
+  .carrossel-cap{padding:11px 14px;text-align:center;font-size:14px;font-weight:600;color:var(--texto);border-top:1px solid var(--borda);background:#fff}
+  .carrossel-cap b{color:var(--cor)}
+  .carrossel-btn{position:absolute;top:43%;transform:translateY(-50%);width:40px;height:40px;border-radius:50%;border:1px solid var(--borda);background:rgba(255,255,255,.94);color:var(--texto);font-size:22px;font-weight:700;cursor:pointer;display:flex;align-items:center;justify-content:center;box-shadow:0 6px 16px rgba(28,45,77,.2);transition:background .15s,transform .15s;z-index:2}
+  .carrossel-btn:hover{background:#fff;transform:translateY(-50%) scale(1.06)}
+  .carrossel-btn.prev{left:10px}
+  .carrossel-btn.next{right:10px}
+  .carrossel-dots{display:flex;justify-content:center;flex-wrap:wrap;gap:8px;margin-top:14px}
+  .carrossel-dot{width:10px;height:10px;border-radius:99px;border:none;background:#d6cec0;cursor:pointer;transition:width .25s,background .25s;padding:0}
+  .carrossel-dot.active{width:26px;background:linear-gradient(90deg,var(--cor),var(--cor-2))}
+
+  /* beneficios + foto realista */
+  .beneficio-foto{margin:8px auto 26px;border-radius:20px;overflow:hidden;border:1px solid var(--borda);box-shadow:0 22px 46px -24px rgba(28,45,77,.35);background:#fff}
+  .beneficio-foto img{width:100%;aspect-ratio:16/9;object-fit:cover;display:block}
+  .beneficio-foto figcaption{padding:10px 14px;font-size:13px;color:var(--cinza);text-align:center;background:#fff}
+  .beneficios{display:grid;gap:12px;margin-top:16px}
+  .beneficio{display:flex;gap:14px;background:var(--fundo);border:1px solid var(--borda);border-radius:16px;padding:18px}
+  .beneficio .n{flex:none;width:40px;height:40px;border-radius:12px;background:linear-gradient(135deg,var(--cor),var(--cor-2));color:#fff;font-weight:800;display:flex;align-items:center;justify-content:center}
+  .beneficio p{color:var(--cinza);font-size:15px}
+
+  /* sin vs con */
+  .compara{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin-top:24px}
+  .lado{border-radius:16px;padding:18px;font-size:14px}
+  .lado h3{font-size:16px;margin-bottom:10px;text-align:center}
+  .lado li{list-style:none;padding:7px 0;border-top:1px solid rgba(0,0,0,.06)}
+  .sem{background:#fff1f2;border:1px solid #fecdd3}
+  .sem li::before{content:"✕ ";color:var(--vermelho);font-weight:700}
+  .com{background:#f0fdf4;border:1px solid #bbf7d0}
+  .com li::before{content:"✓ ";color:var(--verde);font-weight:700}
+
+  /* bonos */
+  .bonus-lista{display:grid;gap:14px;margin-top:24px}
+  .bonus{display:grid;grid-template-columns:108px 1fr;gap:16px;align-items:center;background:var(--fundo);border:1px solid var(--borda);border-radius:18px;padding:14px}
+  .bonus .img{min-height:0;aspect-ratio:1;border-radius:12px;font-size:11px;background:#fff}
+  .bonus .tag{font-size:11px;font-weight:800;letter-spacing:.08em;color:var(--cor-2);text-transform:uppercase}
+  .bonus p{font-size:14px;color:var(--cinza);margin:2px 0 8px}
+  .bonus .valor{font-size:14px}
+  .bonus .valor s{color:var(--cinza)}
+  .bonus .valor b{color:var(--verde)}
+  .soma{margin-top:16px;text-align:center;font-weight:600;background:var(--cor-clara);color:var(--texto);border-radius:14px;padding:14px}
+  .capa-css{position:absolute;inset:0;background:repeating-linear-gradient(to bottom,#faf6ee 0,#faf6ee 11px,#e9e2d4 11px,#e9e2d4 12px);border:2px solid var(--texto);border-radius:11px;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:4px;padding:8px 8px 8px 16px;text-align:center;box-shadow:inset 12px 0 0 rgba(29,95,167,.06)}
+  .capa-css .furos{position:absolute;left:4px;top:6px;bottom:6px;width:6px;background:radial-gradient(circle,#c4d3e8 2.2px,transparent 2.6px) center/6px 12px repeat-y}
+  .capa-css .pill{font-size:7px;font-weight:800;letter-spacing:.05em;background:#e4eaf7;color:var(--texto);padding:2px 6px;border-radius:99px}
+  .capa-css .ico{font-size:20px;line-height:1;margin:2px 0}
+  .capa-css strong{font-family:var(--titulo);font-size:10px;line-height:1.1;color:var(--texto);letter-spacing:-.01em}
+  .capa-css small{font-size:7px;color:var(--cor-2);font-weight:700}
+
+  /* oferta con borde llamativo animado y mockup transparente sobre el valor */
+  .planos{display:grid;grid-template-columns:minmax(0,1fr);gap:18px;margin-top:34px}
+  .plano-borda{position:relative;padding:4px;border-radius:26px;background:linear-gradient(125deg,var(--cor),var(--cor-2),var(--ouro),var(--cor-2),var(--cor));background-size:300% 300%;animation:borda-brilho 4.5s ease infinite;box-shadow:0 24px 60px -18px rgba(225,77,106,.5),0 14px 36px -14px rgba(29,95,167,.45)}
+  @keyframes borda-brilho{
+    0%{background-position:0% 50%}
+    50%{background-position:100% 50%}
+    100%{background-position:0% 50%}
+  }
+  .plano{position:relative;background:#fff;border-radius:22px;padding:34px 20px 28px;text-align:center;min-width:0}
+  .plano .fita{position:absolute;top:-18px;left:50%;transform:translateX(-50%);background:linear-gradient(90deg,var(--cor-2),var(--ouro),var(--cor));color:#fff;font-size:12px;font-weight:800;letter-spacing:.06em;padding:7px 18px;border-radius:99px;white-space:nowrap;box-shadow:0 8px 20px -6px rgba(225,77,106,.7)}
+  .plano h3{font-size:23px;margin-top:6px}
+  .oferta-mockup{max-width:440px;margin:14px auto 4px;background:transparent}
+  .oferta-mockup img{width:100%;height:auto;display:block;filter:drop-shadow(0 14px 22px rgba(28,45,77,.2))}
+  .plano .de{color:var(--cinza);font-size:15px;margin-top:6px}
+  .plano .preco{font-family:var(--titulo);font-size:58px;font-weight:800;line-height:1;margin:8px 0 4px;color:var(--texto)}
+  .plano .preco small{font-size:24px;vertical-align:top;margin-right:2px}
+  .plano .unico{font-size:13px;color:var(--cinza);margin-bottom:20px}
+  .plano ul{list-style:none;text-align:left;margin-bottom:22px}
+  .plano li{padding:9px 0;border-top:1px solid var(--borda);font-size:15px}
+  .plano li::before{content:"✓ ";color:var(--verde);font-weight:800}
+  .plano .btn{font-size:clamp(14px,3.7vw,17px);padding:16px 12px}
+
+  /* garantía con icono oficial del usuario */
+  .garantia{display:flex;flex-direction:column;align-items:center;text-align:center}
+  .selo-img{width:168px;height:auto;margin:0 auto 20px;filter:drop-shadow(0 14px 24px rgba(28,45,77,.18))}
+
+  /* faq */
+  details{background:#fff;border:1px solid var(--borda);border-radius:14px;margin-bottom:10px}
+  summary{list-style:none;cursor:pointer;font-weight:600;padding:18px 48px 18px 18px;position:relative}
+  summary::-webkit-details-marker{display:none}
+  summary::after{content:"+";position:absolute;right:18px;top:50%;transform:translateY(-50%);font-size:22px;color:var(--cor)}
+  details[open] summary::after{content:"–"}
+  details p{padding:0 18px 18px;color:var(--cinza)}
+
+  /* cierre, pie y botón fijo */
+  .fecho{background:var(--texto);color:#fff}
+  .fecho .sub{color:#c9d2e3}
+  footer{text-align:center;color:var(--cinza);font-size:13px;padding:28px 20px}
+  .fixo{position:fixed;left:0;right:0;bottom:0;z-index:10;background:rgba(255,255,255,.94);backdrop-filter:blur(10px);border-top:1px solid var(--borda);padding:10px 16px}
+  .fixo .btn{max-width:740px;margin:0 auto;padding:14px;font-size:16px}
+
+  @media (max-width:520px){
+    .compara{grid-template-columns:1fr}
+    .carrossel-btn{width:34px;height:34px;font-size:18px}
+  }
+</style>
+<!-- Meta Pixel Code -->
+<script>
+!function(f,b,e,v,n,t,s)
+{if(f.fbq)return;n=f.fbq=function(){n.callMethod?
+n.callMethod.apply(n,arguments):n.queue.push(arguments)};
+if(!f._fbq)f._fbq=n;n.push=n;n.loaded=!0;n.version='2.0';
+n.queue=[];t=b.createElement(e);t.async=!0;
+t.src=v;s=b.getElementsByTagName(e)[0];
+s.parentNode.insertBefore(t,s)}(window, document,'script',
+'https://connect.facebook.net/en_US/fbevents.js');
+fbq('init', '1573901941016535');
+fbq('track', 'PageView');
+</script>
+<noscript><img height="1" width="1" style="display:none"
+src="https://www.facebook.com/tr?id=1573901941016535&ev=PageView&noscript=1"
+/></noscript>
+<!-- End Meta Pixel Code -->
+</head>
+<body>
+
+<div class="faixa">Acceso inmediato en tu correo • Pago único de $10.49 USD • Garantía de 7 días</div>
+
+<!-- 1. HERO: promesa + mockup transparente -->
+<section class="hero">
+  <div class="wrap centro">
+    <span class="etiqueta">Cuaderno visual en PDF • De A1 a C2</span>
+    <h1>100 mapas mentales para aprender inglés <span class="destaque">de forma visual y por tu cuenta</span></h1>
+    <p class="sub">Para hispanohablantes que quieren entender, memorizar palabras y formar frases reales estudiando solo 15 minutos al día.</p>
+    <div class="hero-mockup" data-imagem="mockup-transparent.png">
+      <img src="imagens/mockup-transparent.png" alt="Mockup transparente de 100 mapas mentales para aprender inglés con páginas reales de A1 a C2">
+    </div>
+    <a class="btn" href="#oferta">Quiero los 100 mapas por $10.49 →</a>
+    <div class="confianca"><span>Acceso inmediato</span><span>Pago único ($10.49)</span><span>Garantía de 7 días</span></div>
+  </div>
+</section>
+
+<!-- CARRUSEL CONTINUO DE VISTAS REALES DEL PDF -->
+<div class="marquee-sec" aria-label="Vista previa en carrusel de los mapas mentales">
+  <p class="marquee-label">Así se ven las páginas reales por dentro (A1 a C2)</p>
+  <div class="marquee">
+    <div class="marquee-track">
+      <!-- Set 1 -->
+      <div class="marquee-card"><img src="imagens/pdf-p001.png" alt="Portada 100 mapas mentales"><span class="mcap">Índice A1–C2 · 113 págs.</span></div>
+      <div class="marquee-card"><img src="imagens/pdf-p006.png" alt="Mapa mental A1 El verbo To Be"><span>A1 · El verbo To Be</span></div>
+      <div class="marquee-card"><img src="imagens/pdf-p012.png" alt="Mapa mental A1 Los meses"><span>A1 · Los meses</span></div>
+      <div class="marquee-card"><img src="imagens/pdf-p021.png" alt="Mapa mental A2 Was y Were"><span>A2 · Was y Were</span></div>
+      <div class="marquee-card"><img src="imagens/pdf-p026.png" alt="Mapa mental A2 La hora"><span>A2 · La hora</span></div>
+      <div class="marquee-card"><img src="imagens/pdf-p041.png" alt="Mapa mental B1 Aeropuerto"><span>B1 · Aeropuerto</span></div>
+      <div class="marquee-card"><img src="imagens/pdf-p048.png" alt="Mapa mental B1 Emergencias"><span>B1 · Emergencias</span></div>
+      <div class="marquee-card"><img src="imagens/pdf-p061.png" alt="Mapa mental B2 Phrasal Verbs GET"><span>B2 · Phrasal Verbs: GET</span></div>
+      <div class="marquee-card"><img src="imagens/pdf-p070.png" alt="Mapa mental B2 Gerundio o Infinitivo"><span>B2 · Gerundio o infinitivo</span></div>
+      <div class="marquee-card"><img src="imagens/pdf-p081.png" alt="Mapa mental C1 Correo Profesional"><span>C1 · Correo profesional</span></div>
+      <div class="marquee-card"><img src="imagens/pdf-p088.png" alt="Mapa mental C1 Frases Hendidas"><span>C1 · Frases hendidas</span></div>
+      <div class="marquee-card"><img src="imagens/pdf-p100.png" alt="Mapa mental C2 Ironía y Understatement"><span>C2 · Ironía y understatement</span></div>
+      <div class="marquee-card"><img src="imagens/pdf-p106.png" alt="Mapa mental C2 Escritura Persuasiva"><span>C2 · Escritura persuasiva</span></div>
+      <!-- Set 2 duplicado para loop continuo sin cortes -->
+      <div class="marquee-card" aria-hidden="true"><img src="imagens/pdf-p001.png" alt=""><span>Índice A1–C2 · 113 págs.</span></div>
+      <div class="marquee-card" aria-hidden="true"><img src="imagens/pdf-p006.png" alt=""><span>A1 · El verbo To Be</span></div>
+      <div class="marquee-card" aria-hidden="true"><img src="imagens/pdf-p012.png" alt=""><span>A1 · Los meses</span></div>
+      <div class="marquee-card" aria-hidden="true"><img src="imagens/pdf-p021.png" alt=""><span>A2 · Was y Were</span></div>
+      <div class="marquee-card" aria-hidden="true"><img src="imagens/pdf-p026.png" alt=""><span>A2 · La hora</span></div>
+      <div class="marquee-card" aria-hidden="true"><img src="imagens/pdf-p041.png" alt=""><span>B1 · Aeropuerto</span></div>
+      <div class="marquee-card" aria-hidden="true"><img src="imagens/pdf-p048.png" alt=""><span>B1 · Emergencias</span></div>
+      <div class="marquee-card" aria-hidden="true"><img src="imagens/pdf-p061.png" alt=""><span>B2 · Phrasal Verbs: GET</span></div>
+      <div class="marquee-card" aria-hidden="true"><img src="imagens/pdf-p070.png" alt=""><span>B2 · Gerundio o infinitivo</span></div>
+      <div class="marquee-card" aria-hidden="true"><img src="imagens/pdf-p081.png" alt=""><span>C1 · Correo profesional</span></div>
+      <div class="marquee-card" aria-hidden="true"><img src="imagens/pdf-p088.png" alt=""><span>C1 · Frases hendidas</span></div>
+      <div class="marquee-card" aria-hidden="true"><img src="imagens/pdf-p100.png" alt=""><span>C2 · Ironía y understatement</span></div>
+      <div class="marquee-card" aria-hidden="true"><img src="imagens/pdf-p106.png" alt=""><span>C2 · Escritura persuasiva</span></div>
+    </div>
+  </div>
+</div>
+
+<!-- 2. DOLORES: ¿te identificas? -->
+<section class="branco">
+  <div class="wrap">
+    <div class="sec-head">
+      <span class="etiqueta">¿Te identificas?</span>
+      <h2>Si el inglés te parece demasiado difícil, no estás solo</h2>
+    </div>
+    <div class="dores">
+      <div class="dor">“Llevo meses estudiando inglés y todavía no puedo hablar.”</div>
+      <div class="dor">“Me cuesta mucho memorizar las palabras en inglés.”</div>
+      <div class="dor">“Entiendo algunas palabras, pero no consigo formar frases.”</div>
+      <div class="dor">“Empiezo a estudiar, pero después de unos días lo abandono.”</div>
+      <div class="dor">“Estoy cansado de estudiar gramática y no conseguir hablar.”</div>
+      <div class="dor">“Necesito aprender inglés, pero no tengo dinero para pagar un profesor.”</div>
+    </div>
+    <p class="dor-central">“Quiero aprender inglés, pero siento que estudio mucho y avanzo muy poco. Me cuesta memorizar palabras, entender la gramática y formar frases. ¡No sé cómo aprender de una manera más fácil!”</p>
+  </div>
+</section>
+
+<!-- 3. EL PRODUCTO POR DENTRO: números + carrusel interactivo -->
+<section id="por-dentro">
+  <div class="wrap">
+    <div class="sec-head">
+      <span class="etiqueta">Por dentro</span>
+      <h2>Mira los 100 mapas que vas a recibir</h2>
+      <p class="sub">Desliza el carrusel para explorar páginas reales de los 6 niveles (de A1 a C2). Cada mapa reúne vocabulario, frases, alerta de error común y mini ejercicio con respuestas.</p>
+    </div>
+    <div class="numeros">
+      <div class="numero"><b>100</b><span>mapas mentales</span></div>
+      <div class="numero"><b>6</b><span>niveles (A1–C2)</span></div>
+      <div class="numero"><b>113</b><span>páginas en PDF</span></div>
+    </div>
+    <div class="niveles">
+      <span class="nivel"><b>A1</b> · 16 mapas</span>
+      <span class="nivel"><b>A2</b> · 18 mapas</span>
+      <span class="nivel"><b>B1</b> · 18 mapas</span>
+      <span class="nivel"><b>B2</b> · 18 mapas</span>
+      <span class="nivel"><b>C1</b> · 16 mapas</span>
+      <span class="nivel"><b>C2</b> · 14 mapas</span>
+    </div>
+
+    <!-- Carrusel interactivo con flechas y puntos -->
+    <div class="carrossel" id="carrossel-produto" aria-roledescription="carousel" aria-label="Páginas reales de los 100 mapas mentales">
+      <div class="carrossel-viewport">
+        <div class="carrossel-track">
+          <div class="carrossel-slide"><img src="imagens/pdf-p001.png" alt="Portada e índice general de A1 a C2"><div class="carrossel-cap"><b>Portada</b> — Índice completo A1 a C2 (113 páginas)</div></div>
+          <div class="carrossel-slide"><img src="imagens/pdf-p006.png" alt="Mapa mental Nivel A1: El verbo To Be"><div class="carrossel-cap"><b>Nivel A1</b> — El verbo To Be (To Be)</div></div>
+          <div class="carrossel-slide"><img src="imagens/pdf-p012.png" alt="Mapa mental Nivel A1: Los meses"><div class="carrossel-cap"><b>Nivel A1</b> — Los meses (Months &amp; Seasons)</div></div>
+          <div class="carrossel-slide"><img src="imagens/pdf-p021.png" alt="Mapa mental Nivel A2: Was y Were"><div class="carrossel-cap"><b>Nivel A2</b> — Was y Were (Was &amp; Were)</div></div>
+          <div class="carrossel-slide"><img src="imagens/pdf-p026.png" alt="Mapa mental Nivel A2: La hora"><div class="carrossel-cap"><b>Nivel A2</b> — La hora (Telling Time)</div></div>
+          <div class="carrossel-slide"><img src="imagens/pdf-p041.png" alt="Mapa mental Nivel B1: Aeropuerto"><div class="carrossel-cap"><b>Nivel B1</b> — Aeropuerto (At the Airport)</div></div>
+          <div class="carrossel-slide"><img src="imagens/pdf-p048.png" alt="Mapa mental Nivel B1: Emergencias"><div class="carrossel-cap"><b>Nivel B1</b> — Emergencias (Emergencies)</div></div>
+          <div class="carrossel-slide"><img src="imagens/pdf-p061.png" alt="Mapa mental Nivel B2: Phrasal Verbs GET"><div class="carrossel-cap"><b>Nivel B2</b> — Phrasal Verbs: GET</div></div>
+          <div class="carrossel-slide"><img src="imagens/pdf-p070.png" alt="Mapa mental Nivel B2: Gerundio o infinitivo"><div class="carrossel-cap"><b>Nivel B2</b> — Gerundio o infinitivo (Verb Patterns)</div></div>
+          <div class="carrossel-slide"><img src="imagens/pdf-p081.png" alt="Mapa mental Nivel C1: Correo profesional"><div class="carrossel-cap"><b>Nivel C1</b> — Correo profesional (Business Email)</div></div>
+          <div class="carrossel-slide"><img src="imagens/pdf-p088.png" alt="Mapa mental Nivel C1: Frases hendidas"><div class="carrossel-cap"><b>Nivel C1</b> — Frases hendidas (Cleft Sentences)</div></div>
+          <div class="carrossel-slide"><img src="imagens/pdf-p100.png" alt="Mapa mental Nivel C2: Ironía y understatement"><div class="carrossel-cap"><b>Nivel C2</b> — Ironía y understatement</div></div>
+          <div class="carrossel-slide"><img src="imagens/pdf-p106.png" alt="Mapa mental Nivel C2: Escritura persuasiva"><div class="carrossel-cap"><b>Nivel C2</b> — Escritura persuasiva (Persuasive Writing)</div></div>
+        </div>
+      </div>
+      <button class="carrossel-btn prev" type="button" aria-label="Página anterior">‹</button>
+      <button class="carrossel-btn next" type="button" aria-label="Página siguiente">›</button>
+      <div class="carrossel-dots" aria-label="Indicadores del carrusel"></div>
+    </div>
+  </div>
+</section>
+
+<!-- 4. BENEFICIOS + imagen realista de ejemplo -->
+<section class="branco">
+  <div class="wrap">
+    <div class="sec-head">
+      <span class="etiqueta">Beneficios</span>
+      <h2>Lo que cambia cuando estudias de forma visual</h2>
+    </div>
+    <figure class="beneficio-foto">
+      <img src="imagens/mockup-hero.jpg" alt="Ejemplo realista del cuaderno de mapas mentales impreso y abierto sobre un escritorio de estudio">
+      <figcaption>Imprímelos en carpeta o úsalos en tu tablet y celular: tú eliges cómo avanzar cada día.</figcaption>
+    </figure>
+    <div class="beneficios">
+      <div class="beneficio"><div class="n">1</div><div><h3>Memorizas más rápido y sin listas eternas</h3><p>Cada tema está organizado en bloques de colores con íconos y conexiones claras para que tu cerebro lo retenga de un vistazo.</p></div></div>
+      <div class="beneficio"><div class="n">2</div><div><h3>Formas frases útiles desde el primer día</h3><p>No ves palabras sueltas: cada mapa incluye frases de ejemplo y preguntas prácticas listas para usar al viajar, estudiar o trabajar.</p></div></div>
+      <div class="beneficio"><div class="n">3</div><div><h3>Evitas los errores típicos al traducir del español</h3><p>El recuadro “Dica: ¡atención!” te muestra el error común y la forma correcta para que no repitas fallos clásicos.</p></div></div>
+      <div class="beneficio"><div class="n">4</div><div><h3>Sabes exactamente qué estudiar cada día</h3><p>La ruta va de A1 a C2, con mini ejercicios para completar en cada mapa y respuestas al final de cada nivel para estudiar solo.</p></div></div>
+    </div>
+  </div>
+</section>
+
+<!-- 5. SIN x CON -->
+<section>
+  <div class="wrap">
+    <div class="sec-head">
+      <h2>Método tradicional vs. 100 Mapas Mentales</h2>
+    </div>
+    <div class="compara">
+      <div class="lado sem">
+        <h3>Sin los mapas</h3>
+        <ul>
+          <li>Páginas llenas de teoría y reglas que olvidas rápido</li>
+          <li>Listas de vocabulario suelto sin frases reales</li>
+          <li>No saber por dónde empezar ni cómo avanzar</li>
+          <li>Pagar mensualidades caras en cursos o clases</li>
+        </ul>
+      </div>
+      <div class="lado com">
+        <h3>Con los 100 mapas</h3>
+        <ul>
+          <li>Una hoja visual por tema que entiendes en minutos</li>
+          <li>Vocabulario conectado a frases y preguntas útiles</li>
+          <li>Camino ordenado paso a paso desde A1 hasta C2</li>
+          <li>Un solo pago de $10.49 USD y acceso para siempre</li>
+        </ul>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- 6. BONOS -->
+<section class="branco">
+  <div class="wrap">
+    <div class="sec-head">
+      <span class="etiqueta">Incluidos gratis hoy</span>
+      <h2>Y además te llevas 3 bonos digitales</h2>
+    </div>
+    <div class="bonus-lista">
+      <div class="bonus">
+        <div class="img" data-imagem="bonus-1.jpg">
+          <img src="imagens/bonus-1.jpg" alt="Portada Bono 1: Guía de 200 frases esenciales">
+        </div>
+        <div>
+          <span class="tag">Bono 1</span>
+          <h3>Guía de 200 frases para viajar, trabajar y conversar</h3>
+          <p>Expresiones listas para situaciones reales con su traducción al español para soltarte más rápido.</p>
+          <div class="valor"><s>$15 USD</s> <b>gratis hoy</b></div>
+        </div>
+      </div>
+      <div class="bonus">
+        <div class="img" data-imagem="bonus-2.jpg">
+          <img src="imagens/bonus-2.jpg" alt="Portada Bono 2: Plan de estudio visual de 30 días">
+        </div>
+        <div>
+          <span class="tag">Bono 2</span>
+          <h3>Plan visual de estudio de 30 días (15 min/día)</h3>
+          <p>Un calendario práctico para mantener el hábito, saber qué mapa estudiar cada día y no volver a abandonar.</p>
+          <div class="valor"><s>$12 USD</s> <b>gratis hoy</b></div>
+        </div>
+      </div>
+      <div class="bonus">
+        <div class="img" data-imagem="bonus-3.jpg" aria-label="Portada Bono 3: Verbos irregulares y phrasal verbs esenciales">
+          <div class="capa-css">
+            <span class="furos" aria-hidden="true"></span>
+            <span class="pill">BONO 3 • PDF</span>
+            <span class="ico" aria-hidden="true">🧩</span>
+            <strong>VERBOS Y<br>PHRASAL VERBS</strong>
+            <small>Tablas visuales ♥</small>
+          </div>
+        </div>
+        <div>
+          <span class="tag">Bono 3</span>
+          <h3>Verbos irregulares y phrasal verbs esenciales</h3>
+          <p>Tablas visuales de consulta rápida con ejemplos cotidianos para dejar de dudar al hablar.</p>
+          <div class="valor"><s>$14 USD</s> <b>gratis hoy</b></div>
+        </div>
+      </div>
+    </div>
+    <p class="soma">Solo los 3 bonos suman $41 USD — y hoy van incluidos gratis con tu acceso.</p>
+  </div>
+</section>
+
+<!-- 7. OFERTA: plan único con borde llamativo y mockup transparente arriba del precio -->
+<section id="oferta">
+  <div class="wrap">
+    <div class="sec-head">
+      <span class="etiqueta">Oferta especial hoy</span>
+      <h2>Llévate el paquete completo hoy</h2>
+    </div>
+    <div class="planos">
+      <div class="plano-borda">
+        <div class="plano">
+          <span class="fita">★ PAGO ÚNICO • ACCESO INMEDIATO ★</span>
+          <h3>Plan Básico — 100 Mapas Mentales</h3>
+          <div class="oferta-mockup" data-imagem="mockup-oferta.png">
+            <img src="imagens/mockup-oferta.png" alt="Paquete completo de los 100 mapas mentales y bonos incluidos">
+          </div>
+          <p class="de">Valor total con bonos: <s>$51.49 USD</s></p>
+          <p class="preco"><small>$</small>10.49</p>
+          <p class="unico">USD • pago único • sin suscripciones ni cargos extra</p>
+          <ul>
+            <li>PDF completo con los 100 mapas mentales (A1 a C2)</li>
+            <li>113 páginas a color con portadas, ejercicios y respuestas</li>
+            <li>Optimizado para imprimir o ver en celular, tablet y PC</li>
+            <li>Bono 1: Guía de 200 frases esenciales</li>
+            <li>Bono 2: Plan visual de estudio de 30 días</li>
+            <li>Bono 3: Verbos irregulares y phrasal verbs esenciales</li>
+            <li>Acceso inmediato y de por vida + garantía de 7 días</li>
+          </ul>
+          <a class="btn" href="https://checkout.escalepay.com/3942243">Quiero los 100 mapas por $10.49 →</a>
+          <div class="confianca"><span>Descarga instantánea</span><span>Sin mensualidades</span><span>Garantía 7 días</span></div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- 8. GARANTÍA con icono oficial -->
+<section class="branco">
+  <div class="wrap garantia">
+    <img class="selo-img" src="imagens/7diasgarantia.png" alt="Sello oficial de garantía de 7 días">
+    <h2>Riesgo cero durante 7 días</h2>
+    <p class="sub">Compra hoy, descarga los 100 mapas y pruébalos con calma. Si dentro de 7 días sientes que no son para ti, te devolvemos el 100% de tu dinero sin preguntas.</p>
+  </div>
+</section>
+
+<!-- 9. FAQ -->
+<section>
+  <div class="wrap">
+    <div class="sec-head">
+      <h2>Preguntas frecuentes</h2>
+    </div>
+    <div style="margin-top:20px">
+      <details><summary>¿Cómo recibo el material después de pagar?</summary><p>Apenas se confirma el pago, recibes un correo con el enlace de descarga directa del PDF completo y los 3 bonos digitales. Es acceso inmediato.</p></details>
+      <details><summary>¿Tengo que imprimir los mapas?</summary><p>No es obligatorio. Puedes imprimirlos para completar los mini ejercicios a mano o estudiarlos directamente desde tu celular, tablet o computadora.</p></details>
+      <details><summary>¿Sirve si empiezo desde cero?</summary><p>Sí. Empieza desde el nivel A1 (personas, saludos, verbo To Be, números y primeras frases) y avanza paso a paso hasta el nivel C2.</p></details>
+      <details><summary>¿Funciona en el celular?</summary><p>Sí. El PDF se abre en cualquier celular Android o iPhone, tablet o computadora, y puedes hacer zoom en cada mapa con total claridad.</p></details>
+      <details><summary>¿Es un pago único o una mensualidad?</summary><p>Es un único pago de $10.49 USD. No hay suscripciones, renovaciones automáticas ni cargos ocultos.</p></details>
+      <details><summary>¿Y si no me gusta el material?</summary><p>Tienes 7 días de garantía. Si decides que no es para ti, nos escribes y te reembolsamos el 100% del valor pagado.</p></details>
+    </div>
+  </div>
+</section>
+
+<!-- 10. CIERRE -->
+<section class="fecho">
+  <div class="wrap centro">
+    <h2>100 mapas mentales para aprender inglés de A1 a C2 sin complicarte</h2>
+    <p class="sub">Llévate las 113 páginas a todo color y los 3 bonos digitales por un único pago de $10.49 USD.</p>
+    <a class="btn" href="#oferta">Quiero los 100 mapas mentales →</a>
+  </div>
+</section>
+
+<footer>100 Mapas Mentales de Inglés • soporte@tu-correo.com • Todos los derechos reservados</footer>
+
+<div class="fixo"><a class="btn" href="#oferta">Quiero los 100 mapas por $10.49 →</a></div>
+
+<script>
+(function(){
+  const root = document.getElementById('carrossel-produto');
+  if(!root) return;
+  const track = root.querySelector('.carrossel-track');
+  const slides = Array.from(root.querySelectorAll('.carrossel-slide'));
+  const dotsWrap = root.querySelector('.carrossel-dots');
+  const prevBtn = root.querySelector('.prev');
+  const nextBtn = root.querySelector('.next');
+  let index = 0;
+  let timer = null;
+
+  slides.forEach((_, i) => {
+    const d = document.createElement('button');
+    d.type = 'button';
+    d.className = 'carrossel-dot' + (i === 0 ? ' active' : '');
+    d.setAttribute('aria-label', 'Ir a la página ' + (i + 1));
+    d.addEventListener('click', () => go(i, true));
+    dotsWrap.appendChild(d);
+  });
+  const dots = Array.from(dotsWrap.querySelectorAll('.carrossel-dot'));
+
+  function go(i, reset){
+    index = (i + slides.length) % slides.length;
+    track.style.transform = 'translateX(-' + (index * 100) + '%)';
+    dots.forEach((d, di) => d.classList.toggle('active', di === index));
+    if(reset) restart();
+  }
+  function start(){
+    if(timer) return;
+    timer = setInterval(() => go(index + 1, false), 3600);
+  }
+  function stop(){
+    clearInterval(timer);
+    timer = null;
+  }
+  function restart(){ stop(); start(); }
+
+  prevBtn.addEventListener('click', () => go(index - 1, true));
+  nextBtn.addEventListener('click', () => go(index + 1, true));
+  root.addEventListener('mouseenter', stop);
+  root.addEventListener('mouseleave', start);
+
+  let startX = 0;
+  root.addEventListener('touchstart', e => {
+    startX = e.touches[0].clientX;
+    stop();
+  }, {passive:true});
+  root.addEventListener('touchend', e => {
+    const dx = e.changedTouches[0].clientX - startX;
+    if(Math.abs(dx) > 40) go(dx < 0 ? index + 1 : index - 1, false);
+    start();
+  }, {passive:true});
+
+  start();
+})();
+</script>
+</body>
+</html>
